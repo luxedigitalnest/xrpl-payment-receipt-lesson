@@ -1,0 +1,32 @@
+test_bad_drops (test_receipt.ReceiptTests.test_bad_drops) ... ok
+test_bad_hash (test_receipt.ReceiptTests.test_bad_hash) ... ok
+test_duplicate (test_receipt.ReceiptTests.test_duplicate) ... ok
+test_duplicate_network_distinct (test_receipt.ReceiptTests.test_duplicate_network_distinct) ... ok
+test_lowercase_hash (test_receipt.ReceiptTests.test_lowercase_hash) ... ok
+test_missing_delivered_amount (test_receipt.ReceiptTests.test_missing_delivered_amount) ... ok
+test_missing_ledger_hash (test_receipt.ReceiptTests.test_missing_ledger_hash) ... ok
+test_missing_lookup (test_receipt.ReceiptTests.test_missing_lookup) ... ok
+test_missing_result_code (test_receipt.ReceiptTests.test_missing_result_code) ... ok
+test_missing_validation (test_receipt.ReceiptTests.test_missing_validation) ... ok
+test_non_integer_invoice (test_receipt.ReceiptTests.test_non_integer_invoice) ... ok
+test_overpayment_review (test_receipt.ReceiptTests.test_overpayment_review) ... ok
+test_partial_does_not_credit (test_receipt.ReceiptTests.test_partial_does_not_credit) ... ok
+test_provisional (test_receipt.ReceiptTests.test_provisional) ... ok
+test_real_capture (test_receipt.ReceiptTests.test_real_capture) ... ok
+test_tag_boolean (test_receipt.ReceiptTests.test_tag_boolean) ... ok
+test_tag_zero (test_receipt.ReceiptTests.test_tag_zero) ... ok
+test_tec (test_receipt.ReceiptTests.test_tec) ... ok
+test_token_unsupported (test_receipt.ReceiptTests.test_token_unsupported) ... ok
+test_truthy_not_boolean (test_receipt.ReceiptTests.test_truthy_not_boolean) ... ok
+test_unavailable_amount (test_receipt.ReceiptTests.test_unavailable_amount) ... ok
+test_wrong_hash (test_receipt.ReceiptTests.test_wrong_hash) ... ok
+test_wrong_ledger (test_receipt.ReceiptTests.test_wrong_ledger) ... ok
+test_wrong_network (test_receipt.ReceiptTests.test_wrong_network) ... ok
+test_wrong_receiver (test_receipt.ReceiptTests.test_wrong_receiver) ... ok
+test_wrong_tag (test_receipt.ReceiptTests.test_wrong_tag) ... ok
+test_wrong_type (test_receipt.ReceiptTests.test_wrong_type) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 0.001s
+
+OK

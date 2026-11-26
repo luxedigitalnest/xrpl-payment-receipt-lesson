@@ -1,0 +1,21 @@
+{
+  "source": "https://testnet.xrpl-labs.com/",
+  "observed_at": "2026-11-26T10:50:52.520Z",
+  "network": "testnet",
+  "note": "Selected fields of a real API v2 tx lookup; no user transaction, no owner wallet, no mainnet value. The preceding ledger lookup returned the same hash and delivered amount. Second provider request failed; this is not independent-node corroboration.",
+  "result": {
+    "status": "success",
+    "validated": true,
+    "hash": "036051303E067CF631910FECD53EC1742D6E505F4237C30B459BF578FA664DC3",
+    "ledger_index": 10334,
+    "ledger_hash": "DF66575D72F956D076FFAEB36DCE0D28CEDD1E1B0E6D1F4F733B6CBD56740430",
+    "close_time_iso": "2026-11-26T10:50:41Z",
+    "tx_json": {
+      "TransactionType": "Payment",
+      "Destination": "rJ13fFbRaYvuY5Xbd1QE4HCrV1mKdFaLaj",
+      "DeliverMax": "100000000",
+      "Flags": 0
+    },
+    "meta": {"TransactionResult": "tesSUCCESS", "delivered_amount": "100000000"}
+  }
+}
